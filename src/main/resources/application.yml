@@ -1,0 +1,72 @@
+spring:
+  application:
+    name: powerbank-station
+
+  datasource:
+    url: jdbc:postgresql://localhost:${POSTGRES_PORT:5432}/${POSTGRES_DB:station_db}
+    username: ${POSTGRES_USER:station_tech_user}
+    password: ${POSTGRES_PASSWORD:station_tech_user_password}
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate:
+        format_sql: true
+
+
+# STATION DOMAIN CONFIG
+
+station:
+  config:
+    SMALL:
+      max-temperature: 70
+      count-slots: 4
+
+    MEDIUM:
+      max-temperature: 80
+      count-slots: 8
+
+    LARGE:
+      max-temperature: 89
+      count-slots: 12
+
+
+# TELEMETRY CONFIG
+
+telemetry:
+  ingestion:
+    idempotency-ttl-minutes: 1440
+  worker:
+    batch-size: ${TELEMETRY_WORKER_BATCH_SIZE:100}
+    fixed-delay-ms: ${TELEMETRY_WORKER_FIXED_DELAY_MS:2000}
+
+
+# OUTBOX CONFIG
+
+outbox:
+  worker:
+    batch-size: ${OUTBOX_WORKER_BATCH_SIZE:100}
+    fixed-delay-ms: ${OUTBOX_WORKER_FIXED_DELAY_MS:100}
+    max-retries: ${OUTBOX_WORKER_MAX_RETRIES:5}
+
+
+
+# MQTT CONFIG
+
+mqtt:
+  broker-url: tcp://localhost:${MQTT_PORT:1883}
+  websocket-port: ${MQTT_WS_PORT:9001}
+  client-id: powerbank-backend
+  topic:
+    station: station/+/telemetry
+    command: station/+/command
+
+
+# LOGGING
+
+logging:
+  level:
+    root: INFO
+    dev.powerbank: DEBUG
+    org.hibernate.SQL: DEBUG

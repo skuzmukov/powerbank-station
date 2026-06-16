@@ -1,0 +1,59 @@
+1781544879: mosquitto version 2.1.2 starting
+1781544879: Config loaded from /mosquitto/config/mosquitto.conf.
+1781544879: Bridge support available.
+1781544879: Persistence support available.
+1781544879: TLS support available.
+1781544879: TLS-PSK support available.
+1781544879: Websockets support available.
+1781544879: Opening ipv4 listen socket on port 1883.
+1781544879: Opening ipv6 listen socket on port 1883.
+1781544879: mosquitto version 2.1.2 running
+1781545093: New connection from 172.18.0.1:62764 on port 1883.
+1781545093: New client connected from 172.18.0.1:62764 as powerbank-backend-50e2d5a1-e21d-4084-b75b-11c2dfc6c051 (p4, c1, k60).
+1781545357: Client powerbank-backend-50e2d5a1-e21d-4084-b75b-11c2dfc6c051 [172.18.0.1:62764] disconnected: connection closed by client.
+1781545364: New connection from 172.18.0.1:64274 on port 1883.
+1781545365: New client connected from 172.18.0.1:64274 as powerbank-backend-707aefbc-5270-44e7-8e4e-5e10307b86e0 (p4, c1, k60).
+1781545505: Client powerbank-backend-707aefbc-5270-44e7-8e4e-5e10307b86e0 [172.18.0.1:64274] disconnected: connection closed by client.
+1781545511: New connection from 172.18.0.1:63162 on port 1883.
+1781545512: New client connected from 172.18.0.1:63162 as powerbank-backend-c5154e7f-186d-4023-abeb-3fdf6be24583 (p4, c1, k60).
+1781545520: Client powerbank-backend-c5154e7f-186d-4023-abeb-3fdf6be24583 [172.18.0.1:63162] disconnected: connection closed by client.
+1781545548: mosquitto version 2.1.2 terminating
+1781545548: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1781545548: Warning: File /mosquitto/data//mosquitto.db.new has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/data//mosquitto.db.new`.
+
+1781545632: mosquitto version 2.1.2 starting
+1781545632: Config loaded from /mosquitto/config/mosquitto.conf.
+1781545632: Bridge support available.
+1781545632: Persistence support available.
+1781545632: TLS support available.
+1781545632: TLS-PSK support available.
+1781545632: Websockets support available.
+1781545632: Opening ipv4 listen socket on port 1883.
+1781545632: Opening ipv6 listen socket on port 1883.
+1781545632: mosquitto version 2.1.2 running
+1781545650: New connection from 172.18.0.1:56278 on port 1883.
+1781545650: New client connected from 172.18.0.1:56278 as powerbank-backend-b73ae351-8072-4e3a-bde2-30fa3230a0c0 (p4, c1, k60).
+1781545658: Client powerbank-backend-b73ae351-8072-4e3a-bde2-30fa3230a0c0 [172.18.0.1:56278] disconnected: connection closed by client.
+1781545914: mosquitto version 2.1.2 terminating
+1781545914: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1781545914: Warning: File /mosquitto/data//mosquitto.db.new has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/data//mosquitto.db.new`.
+
+1781545982: mosquitto version 2.1.2 starting
+1781545982: Config loaded from /mosquitto/config/mosquitto.conf.
+1781545982: Bridge support available.
+1781545982: Persistence support available.
+1781545982: TLS support available.
+1781545982: TLS-PSK support available.
+1781545982: Websockets support available.
+1781545982: Opening ipv4 listen socket on port 1883.
+1781545982: Opening ipv6 listen socket on port 1883.
+1781545982: mosquitto version 2.1.2 running
+1781546014: New connection from 172.18.0.1:64390 on port 1883.
+1781546014: New client connected from 172.18.0.1:64390 as powerbank-backend-d1a87cff-2305-4bbd-a168-de0f6d442147 (p4, c1, k60).
+1781546023: Client powerbank-backend-d1a87cff-2305-4bbd-a168-de0f6d442147 [172.18.0.1:64390] disconnected: connection closed by client.
+1781547783: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1781547783: Warning: File /mosquitto/data//mosquitto.db.new has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/data//mosquitto.db.new`.
+
